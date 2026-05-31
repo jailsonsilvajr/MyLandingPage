@@ -1,5 +1,3 @@
 <Solution>
-  <Project Path="MyLandingPage.Shared/MyLandingPage.Shared.csproj" />
-  <Project Path="MyLandingPage.Web/MyLandingPage.Web.csproj" />
-  <Project Path="MyLandingPage/MyLandingPage.csproj" />
+  <Project Path="MyLandingPage.Web.Blazor/MyLandingPage.Web.Blazor.csproj" Id="ffae0462-6162-45b7-b55b-8bea715dfc6e" />
 </Solution>
