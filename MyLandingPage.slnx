@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MyLandingPage.Shared/MyLandingPage.Shared.csproj" />
+  <Project Path="MyLandingPage.Web/MyLandingPage.Web.csproj" />
+  <Project Path="MyLandingPage/MyLandingPage.csproj" />
+</Solution>
